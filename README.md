@@ -37,3 +37,22 @@ cd paper.id
 - Klik Test Suites
 - Pilih Test Suite
 - Klik Run
+
+**REST API Postman**
+
+Pastikan software berikut sudah terinstall:
+
+- Postman
+
+**Open Project**
+
+1. Buka Postman
+2. Klik File
+3. Pilih Import
+4. Pilih file Rest API - Regres.in
+
+**Menjalankan Tes**
+
+- Klik collection Rest API -Regres.in
+- Pilih case (success response, failed missing password, email not register)
+- Klik tombol send
